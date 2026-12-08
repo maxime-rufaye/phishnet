@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community · Phish Net</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="community">
+  <div id="site-header"></div>
+  <main class="wrap">
+    <h1>Community</h1>
+    <p class="lead">Share phishing attempts, ask questions and read current scam alerts. Posts are saved in this browser only, so never include personal details.</p>
+
+    <div class="grid grid-2" style="align-items:start;gap:56px">
+      <div class="stack">
+        <section>
+          <h2>Report a phishing attempt</h2>
+          <form id="report-form" class="form-stack">
+            <div><label for="r-type">Where did it arrive?</label>
+              <select id="r-type"><option>Email</option><option>Text message</option><option>Phone call</option><option>Social media</option><option>QR code</option><option>Website</option></select></div>
+            <div><label for="r-claim">Who did it pretend to be?</label><input type="text" id="r-claim" maxlength="80" placeholder="e.g. a toll company, the university IT desk"></div>
+            <div><label for="r-desc">What happened? What gave it away?</label><textarea id="r-desc" maxlength="1000" style="font-family:var(--font);min-height:100px" placeholder="Describe the message. Remove personal details." required></textarea></div>
+            <div class="row"><button class="btn" type="submit">Post report</button><span class="small muted">Also report at <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener">reportfraud.ftc.gov</a></span></div>
+          </form>
+        </section>
+        <section>
+          <div class="row"><h2 style="margin:0">Recent reports</h2><span class="spacer"></span><select id="r-sort" style="width:auto;padding:4px 8px;font-size:.85rem" aria-label="Sort"><option value="new">Newest</option><option value="top">Most helpful</option></select></div>
+          <div id="reports" style="margin-top:10px"></div>
+        </section>
+      </div>
+
+      <div class="stack">
+        <section>
+          <h2>Scam alerts</h2>
+          <div class="alert-item"><strong>Unpaid toll texts</strong><br><span class="small">The FBI warned about texts claiming you owe a small toll balance, with a link to "pay". Check your account on your toll agency's official site instead. <a href="https://www.ic3.gov/PSA/2024/PSA240412" target="_blank" rel="noopener">FBI IC3 alert</a></span></div>
+          <div class="alert-item"><strong>QR codes hiding bad links</strong><br><span class="small">Scammers put QR codes on parking meters, in emails and on fake delivery notices. <a href="https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information" target="_blank" rel="noopener">FTC alert</a></span></div>
+          <div class="alert-item"><strong>AI voice clones in "family emergency" calls</strong><br><span class="small">A call can sound exactly like a relative. Hang up and call them back on a number you know. <a href="https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes" target="_blank" rel="noopener">FTC alert</a></span></div>
+          <div class="alert-item"><strong>Gift card requests from "your boss"</strong><br><span class="small">Business email compromise often has no link at all, just an urgent request. <a href="https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/business-email-compromise" target="_blank" rel="noopener">FBI on BEC</a></span></div>
+        </section>
+
+        <section>
+          <h2>Questions</h2>
+          <form id="q-form" class="row"><input type="text" id="q-text" maxlength="200" placeholder="Ask the community a question" style="flex:1" required><button class="btn" type="submit">Ask</button></form>
+          <div id="questions" style="margin-top:10px"></div>
+        </section>
+
+        <section>
+          <h2>Rate Phish Net</h2>
+          <div class="stars" id="stars" role="radiogroup" aria-label="Rating"></div>
+          <p class="small muted" id="rating-text"></p>
+          <textarea id="feedback" maxlength="500" style="font-family:var(--font);min-height:70px" placeholder="What should we improve? (optional)"></textarea>
+          <div class="row" style="margin-top:8px"><button class="btn ghost sm" id="send-feedback">Save feedback</button></div>
+        </section>
+
+        <section>
+          <h2>Support</h2>
+          <p class="small">Questions about Phish Net? Contact the project team at <strong>support@phishnet.example</strong> (placeholder; replace with your real contact before publishing).</p>
+          <p class="small">Think you've been scammed? Contact your bank first, then report at <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener">reportfraud.ftc.gov</a> and <a href="https://www.ic3.gov" target="_blank" rel="noopener">ic3.gov</a>.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/common.js"></script>
+  <script src="js/community.js"></script>
+</body>
+</html>

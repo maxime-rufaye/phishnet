@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz · Phish Net</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>@media (max-width: 760px) { main .grid { grid-template-columns: 1fr !important; } }</style>
+</head>
+<body data-page="quiz">
+  <div id="site-header"></div>
+  <main class="wrap">
+    <h1>Quiz</h1>
+    <p class="lead">Ten questions with instant feedback.</p>
+    <div class="grid" style="align-items:start; grid-template-columns: minmax(0,2fr) minmax(200px,1fr); gap:56px">
+      <section class="quiz-box" id="quiz" aria-live="polite"></section>
+      <aside class="leaderboard">
+        <h2>Leaderboard</h2>
+        <div id="board"></div>
+        <p class="small muted" style="margin-top:12px">Scores from this browser.</p>
+      </aside>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/common.js"></script>
+  <script src="data/quiz.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

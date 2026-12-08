@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phish Net · Learn to spot phishing</title>
+  <meta name="claude:search" content="Phish Net is a phishing-awareness training website with lessons, a quiz, a safe phishing simulator inbox and a testing lab that checks suspicious links, text messages and email headers. Visitors click red flags in a sample scam email, earn badges and track progress. Clean teal and white design with dark mode.">
+  <meta name="description" content="Phish Net: phishing awareness training, quizzes, a phishing simulator and tools for checking suspicious links, texts and emails.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Don't take the bait.</h1>
+      <p>Learn to recognize fake emails, texts and login pages with short lessons, a quiz, safe practice emails and simple checking tools.</p>
+      <div class="row">
+        <a class="btn" href="learn.html">Start learning</a>
+        <a class="btn ghost" href="lab.html">Check something suspicious</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="row"><h2 style="margin:0">Spot the five red flags</h2><span class="spacer"></span><span class="small muted" id="flag-count">0 / 5 found</span></div>
+      <p class="muted small" style="margin:6px 0 16px">Click everything in this email that looks suspicious. Hover over the button to see where it really goes.</p>
+      <div class="email" id="redflag-email">
+        <div class="email-head">
+          <div class="subj"><span class="flag" data-flag="urgent">Final notice: your CloudBox account will be deleted in 24 hours</span></div>
+          <div><strong>From</strong> CloudBox Security &lt;<span class="flag" data-flag="sender">security@cloudb0x-alerts.net</span>&gt;</div>
+          <div><strong>To</strong> you@example.edu</div>
+        </div>
+        <div class="email-body">
+          <p><span class="flag" data-flag="greeting">Dear Valued Customer,</span></p>
+          <p>We detected unusual activity on your CloudBox storage account. To keep your files safe, your account has been temporarily limited.</p>
+          <p><span class="flag" data-flag="info">To restore access, confirm your password, phone number and date of birth on our secure page.</span> If you do not respond, your files will be permanently removed.</p>
+          <p><span class="flag fake-btn" data-flag="link" data-href="http://cloudb0x-verify.top/login?id=88231">Verify my account</span></p>
+          <p style="margin:0">Thank you,<br>The CloudBox Security Team</p>
+        </div>
+      </div>
+      <ul class="flag-notes" id="flag-explain"></ul>
+      <div class="row small" style="margin-top:12px"><button class="btn ghost sm" id="flag-reset">Start over</button><button class="btn ghost sm" id="flag-reveal">Show answers</button></div>
+    </section>
+
+    <section>
+      <h2>Your progress</h2>
+      <ul class="stats" id="progress"></ul>
+      <div class="badges" id="badges" style="margin-top:24px"></div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

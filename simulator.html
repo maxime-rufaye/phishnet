@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phishing Simulator · Phish Net</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="simulator">
+  <div id="site-header"></div>
+  <main class="wrap">
+    <h1>Simulator</h1>
+    <p class="lead" style="margin-bottom:16px">Open each email and decide whether to report it or mark it safe. Everything here is fictional, and the fake login page saves nothing.</p>
+    <div class="row" style="margin:16px 0">
+      <select id="set" style="width:auto" aria-label="Email set"></select>
+      <span class="spacer"></span>
+      <span class="small muted" id="sim-score"></span>
+      <button class="btn ghost sm" id="sim-restart">Restart</button>
+    </div>
+    <div class="inbox">
+      <nav class="inbox-list" id="inbox-list" aria-label="Inbox"></nav>
+      <section class="inbox-view" id="inbox-view" aria-live="polite"></section>
+    </div>
+    <div id="sim-summary" style="margin-top:20px"></div>
+  </main>
+  <div id="site-footer"></div>
+  <div id="overlay-root"></div>
+  <script src="js/common.js"></script>
+  <script src="data/simulator.js"></script>
+  <script src="js/simulator.js"></script>
+</body>
+</html>
